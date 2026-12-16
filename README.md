@@ -77,6 +77,9 @@ First-Year B.Tech Artificial Intelligence Student
 
 GitHub: "https://github.com/prathmesh600wakhore-max" (https://github.com/prathmesh600wakhore-max)
 
+Google colab:
+"https://colab.research.google.com/drive/17bSyUld hP0rZByNByyAAr5vael5w7ck-?usp=sharing"
+
 ---
 
 ⭐ Thank you for visiting my project!
