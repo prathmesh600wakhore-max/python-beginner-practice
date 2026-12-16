@@ -18,62 +18,65 @@ I'm learning Python by building practical projects and improving my problem-solv
 - 🤖 Interested in Artificial Intelligence & Machine Learning
 - 🚀 Focused on building real-world projects
 
-🛠️ Technologies & Skills
+📊 Student Performance Analytics Dashboard
 
-- Python
-- Programming Fundamentals
-- Functions
-- Lists & Dictionaries
-- File Handling
-- Exception Handling
-- CSV Data Processing
+A Python-based academic performance analysis project that evaluates student results, calculates rankings, and visualizes academic performance through an interactive dashboard.
 
-📂 Projects
+🚀 Project Overview
 
-1. Student Performance Analyzer
+This project analyzes student marks across multiple subjects and generates useful academic insights through data processing and visualization.
 
-A Python-based application that analyzes student academic performance.
+✨ Key Features
 
-Features:
-
-- Automatic percentage calculation
-- Grade assignment
-- Pass/Fail evaluation
+- Automatic percentage and grade calculation
+- Student ranking system
 - Topper identification
-- Class average calculation
+- Pass/Fail analysis
+- Subject-wise average marks
+- Student performance comparison
+- Grade distribution visualization
 - CSV report generation
 
-File: "student_performance_analyzer.py"
+🛠️ Technologies Used
 
-2. Python Basics
+- Python
+- Pandas
+- Plotly
+- Google Colab
+- CSV File Handling
 
-Collection of beginner Python programs.
+📂 Project Files
 
-File: "hello_world.py"
+- "student_performance_analyzer.py" – Original Python analyzer
+- "student_performance_dashboard.ipynb" – Dashboard notebook
+- "student_performance_report.csv" – Generated results
+- "screenshots/" – Dashboard screenshots
+
+▶️ How to Run
+
+1. Open the notebook in Google Colab.
+2. Run the code cells.
+3. View the student rankings and analytics charts.
+4. Generate and download the CSV report.
+
+🎯 Learning Outcomes
+
+Through this project, I practised:
+
+- Python programming
+- Data manipulation with Pandas
+- Data visualization with Plotly
+- Data analysis
+- Report generation
+
+👨‍💻 Developer
+
+Prathmesh Wakhore
+
+First-Year B.Tech Artificial Intelligence Student
+
+GitHub: "https://github.com/prathmesh600wakhore-max" (https://github.com/prathmesh600wakhore-max)
 
 ---
 
-🎯 My Learning Goals
-
-- Strengthen Python programming
-- Learn Data Structures & Algorithms
-- Master Git and GitHub
-- Explore Data Science
-- Learn Machine Learning
-- Build practical AI projects
-
-📈 Learning Journey
-
-Currently building my programming foundation and gradually exploring Artificial Intelligence and Machine Learning.
-
-Learning by building. Improving every day!
-
----
-
-🤝 Connect With Me
-
-- GitHub: https://github.com/prathmesh600wakhore-max
-
----
-
-⭐ Thanks for visiting my repository!
+⭐ Thank you for visiting my project!
